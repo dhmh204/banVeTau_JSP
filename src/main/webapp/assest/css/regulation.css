@@ -1,0 +1,53 @@
+.yellow {
+  background-color: #fff024 !important;
+}
+
+.blue {
+  background-color: #0091d4 !important;
+}
+
+.green {
+  background-color: #9bc21e !important;
+}
+
+#content .center .lable {
+  background: url("./img/label_bg.png") right bottom no-repeat #0082c4;
+  width: 170px;
+  margin-bottom: 20px;
+  padding: 5px 10px;
+}
+#content .center .lable b {
+  color: white;
+  text-transform: uppercase;
+  font-family: Verdana;
+  font-size: 14px;
+}
+
+#content .center {
+  width: 100%;
+}
+#content .center .list-group {
+  padding: 0 15px;
+  margin-bottom: 20px;
+}
+#content .center .list-group .badge {
+  min-width: 10px;
+  border-radius: 10px;
+  background-color: #2fa4e7;
+  margin-right: 10px;
+}
+
+#content .center .list-group .list-group-item {
+  padding: 10px 15px;
+}
+#content .center .list-group .child {
+  padding: 10px 15px 10px 40px;
+}
+#content .center .list-group .list-group-item a {
+  text-decoration: none;
+  color: #0082c4;
+}
+
+#content .center .list-group-item:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,43 @@
+.yellow {
+  background-color: #fff024 !important;
+}
+
+.blue {
+  background-color: #0091d4 !important;
+}
+
+.green {
+  background-color: #9bc21e !important;
+}
+
+#content .center {
+  width: 100%;
+}
+#content .center .contact {
+  padding: 0 15px;
+}
+#content .center .label h3 {
+  font-size: 24px;
+  font-weight: 400;
+  margin: 20px 0 10px;
+  color: #0091d4;
+}
+#content .center .contact .contact-left {
+  width: 50%;
+  display: block;
+}
+#content .center .contact h5 {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #e55a05;
+  font-weight: bold;
+}
+
+#content .center .contact .contact-left p,
+#content .center .contact .contact-right p {
+  color: #555;
+  letter-spacing: 0.5px;
+}
+#content .center .contact .contact-left p {
+  font-size: 14px;
+}

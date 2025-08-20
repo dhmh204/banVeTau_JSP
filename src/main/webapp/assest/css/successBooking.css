@@ -1,0 +1,11 @@
+@charset "UTF-8";
+
+
+#content .lable {
+  background: url("./img/label_bg.png") right bottom no-repeat #0082c4;
+  width: 200px;
+  color: white;
+  margin-bottom: 20px;
+  padding: 5px 10px;
+  width: 320px;
+}

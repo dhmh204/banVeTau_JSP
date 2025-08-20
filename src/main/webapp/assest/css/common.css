@@ -1,0 +1,320 @@
+@charset "UTF-8";
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+	font-size: 15px;
+	color: #0091d4;
+}
+
+.red, .error, .required {
+	color: red !important ;
+}
+
+.error {
+	font-size: 12px !important;
+}
+
+.weight-600 {
+	font-weight: 600;
+}
+
+.required {
+	margin-left: 5px;
+}
+
+.flex {
+	display: flex;
+	gap: 10px;
+}
+
+.left {
+	float: left;
+}
+
+.right {
+	float: right;
+}
+
+hr {
+	color: #7c7c7c;
+}
+
+.center {
+	margin: 0 auto;
+	max-width: 1024px;
+}
+
+.clear {
+	clear: both;
+}
+
+.color-blue {
+	color: #0091d4;
+}
+
+b a {
+	text-decoration: none;
+}
+
+b a:hover {
+	text-decoration: underline;
+}
+
+.button .btn {
+	font-size: 12px;
+	background-image: linear-gradient(#54b4eb, #2fa4e7 60%, #1d9ce5);
+	background-repeat: no-repeat;
+	border-bottom: 1px solid #178acc;
+}
+
+#header {
+	background: linear-gradient(#0083c1, #0091d4);
+	position: sticky;
+	top: 0;
+	z-index: 2;
+}
+
+#header .header-img-logo {
+	float: left;
+	width: 236px;
+}
+
+#header .header-img-logo img {
+	width: 236px;
+}
+
+#header .header-date {
+	display: block;
+	float: left;
+	margin-top: 62px;
+	color: white;
+}
+
+#navbar {
+	background-color: #1995dc;
+	margin: 15px 0 15px 0;
+}
+
+#navbar li {
+	display: inline;
+	color: white;
+}
+
+#navbar li a {
+	text-decoration: none;
+	margin: 15px;
+	color: white;
+}
+
+#navbar .home-icon {
+	width: 15px;
+	color: white;
+}
+
+#content, #footer {
+	background-color: #f0f1f3;
+}
+
+#content .center, #footer .center {
+	background-color: white;
+	width: 100%;
+	padding: 0 10px 10px;
+}
+
+#content .title {
+	padding: 5px 0 5px 20px;
+	vertical-align: middle;
+	background-color: #e6e6e6;
+	border-bottom: solid 3px #0082c4;
+	letter-spacing: 1px;
+}
+
+#content .title i {
+	margin-right: 8px;
+}
+
+#content .border {
+	padding: 0px 15px 20px;
+	border: 1px solid #e6e6e6;
+}
+
+#content .informaition-journey label {
+	font-size: 12px;
+	color: #317eac;
+}
+
+#content .informaition-journey input {
+	font-size: 12px;
+}
+
+#content .widget {
+	margin-top: 10px;
+}
+
+#content .button {
+	margin-top: 20px;
+}
+
+#content .content-ticket {
+	flex-direction: column;
+	gap: 10px;
+	width: 25%;
+}
+
+#content .content-ticket .ticket-selected {
+	flex-direction: column;
+	gap: 10px;
+	padding-bottom: 0px;
+}
+
+#content .ticket-cart p {
+	color: red;
+	margin: 0;
+	margin-top: 10px;
+}
+
+#content .ticket-cart .button {
+	margin: 5px;
+}
+
+#content .banner-home img {
+	width: 482px;
+}
+
+#content .social {
+	flex-direction: column;
+	gap: 10px;
+}
+
+#content .social p {
+	margin: 0;
+	margin-top: 10px;
+}
+
+#content .content-ticket img {
+	width: 32px;
+}
+
+#content .content-ticket .banner-social img {
+	width: 194px;
+}
+
+#content .social .img-phone {
+	width: 100px;
+}
+
+#content .search-bill {
+	flex-direction: column;
+	/* gap: 10px; */
+}
+
+#content .search-bill .weight-600 {
+	margin-top: 10px;
+	margin: 0px;
+}
+/* NOTE */
+#content .note .center {
+	justify-content: center;
+}
+
+#content .note .center p {
+	background-color: #d9edf7;
+	border-color: #bce8f1;
+	border: 1px solid transparent;
+	border-radius: 4px;
+	width: 100%;
+	color: #3a87ad;
+	padding: 10px;
+	margin-top: 10px;
+}
+
+#content .download .center {
+	flex-direction: column;
+	padding: 30px 0 50px;
+}
+
+#content .download .download-text {
+	color: black;
+}
+
+#content .download img {
+	width: 130px;
+}
+
+/* MODAL */
+#modal-instruction, #modal-notify {
+	position: fixed;
+	top: 0;
+	bottom: 0;
+	right: 0;
+	left: 0;
+	background-color: rgba(0, 0, 0, 0.4);
+	justify-content: center;
+	transform: translateY(-1000px);
+	transition: all 0.5s;
+	z-index: 10;
+}
+
+.modal-container {
+	background-color: white;
+	width: fit-content;
+	height: fit-content;
+	padding: 20px;
+	margin-top: 50px;
+	border-radius: 10px;
+}
+
+#modal-instruction .modal-container .modal-content {
+	margin-bottom: -20px;
+}
+
+.modal-container .button {
+	float: right;
+}
+
+.modal-container .button i {
+	color: white;
+	margin-right: 5px;
+}
+
+#modal-instruction.show, #modal-notify.show {
+	transform: translateY(0px);
+	transition: all 0.5s;
+}
+
+#footer .center {
+	padding: 0px;
+}
+
+#footer .bar {
+	background-color: #ccc;
+	height: 50px;
+	margin-bottom: 20px;
+}
+
+#footer .footer-text p {
+	font-size: 16px;
+	font-family: "Time new romand";
+	margin-bottom: 0;
+	color: rgb(175, 63, 63);
+	margin-bottom: 5px;
+}
+
+#footer .footer-text .text-color-black {
+	color: black;
+}
+
+#footer .footer-img {
+	justify-content: center;
+	margin: 20px 0;
+}
+
+#footer .footer-img img {
+	width: 150px;
+}

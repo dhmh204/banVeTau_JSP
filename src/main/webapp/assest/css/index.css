@@ -1,0 +1,27 @@
+#content .informaition-journey {
+  width: 25%;
+}
+
+#content .content-ticket-cart {
+  flex-direction: column;
+  gap: 10px;
+  width: 25%;
+}
+
+#content .content-ticket-cart .ticket-selected {
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 0px;
+}
+
+#content .ticket-cart .button {
+  margin: 5px;
+}
+
+#content .content-ticket-cart img {
+  width: 32px;
+}
+
+#content .content-ticket-cart .banner-social img {
+  width: 194px;
+}

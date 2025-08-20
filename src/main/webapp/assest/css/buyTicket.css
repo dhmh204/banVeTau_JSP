@@ -1,0 +1,252 @@
+.sold-out{
+	background: red !important; 
+	opacity: 0.5; 
+	cursor: not-allowed; 
+    pointer-events: none;
+}
+
+.font-size-12{
+	font-size: 12px !important;  
+	color: black; 
+	text-align: left;
+	border: 0; 
+	width: 100%; 
+    box-sizing: border-box;
+    display: block;
+}
+
+a {
+	text-decoration: none !important;
+}
+
+.yellow {
+	background-color: #fff024 !important;
+}
+
+.blue {
+	background-color: #0091d4 !important;
+}
+
+.green {
+	background-color: #9bc21e !important;
+}
+
+#content .content-train .lable {
+	background: url("./img/label_bg.png") right bottom no-repeat #0082c4;
+	width: 430px;
+	color: white;
+	margin-bottom: 20px;
+	padding: 5px 10px;
+}
+
+#content .content-train .lable b {
+	color: white;
+}
+
+#content .content-ticket {
+	flex-direction: column;
+	gap: 10px;
+	width: 25%;
+}
+
+#content .content-ticket .ticket-selected {
+	flex-direction: column;
+	gap: 10px;
+	padding-bottom: 0px;
+}
+
+#content .content-ticket img {
+	width: 32px;
+}
+
+#content .content-ticket .banner-social img {
+	width: 194px;
+}
+
+#content .train {
+	width: 768px;
+	height: 150px;
+	overflow-x: auto;
+	white-space: nowrap;
+	float: left;
+	margin-left: 0px;
+}
+
+#content .train .train-item {
+	background-color: #999;
+	width: 120px;
+	/* height: 120px; */
+	border-radius: 20px;
+	padding: 0px 5px;
+	text-align: center;
+	display: inline-block;
+}
+
+#content .train p {
+	height: 15px;
+	border-radius: 10px;
+	background-color: #fff;
+	display: inline-block;
+	font-size: 10px;
+	font-weight: 700;
+	width: 44px;
+	margin-bottom: 5px;
+	color: black;
+}
+
+#content .train .train-inf {
+	height: 70px;
+	width: 110px;
+	border-radius: 10px;
+	background-color: #fff;
+	font-size: 9px;
+	padding-top: 5px;
+	text-align: left;
+}
+
+#content .train .train-inf span {
+	font-size: 9px;
+	color: black;
+	padding: 0;
+	display: inline;
+	margin-right: 5px;
+}
+
+#content .train .train-inf .col-6 {
+	margin: 0;
+}
+
+#content .train .train-inf .quantity {
+	font-size: 14px;
+}
+
+#content .train .circle {
+	justify-content: center;
+	padding-top: 5px;
+	gap: 30px;
+	padding-bottom: 5px;
+}
+
+#content .train .circle div {
+	width: 20px;
+	height: 20px;
+	background-color: white;
+	border-radius: 50%;
+}
+
+#content .train-carriages {
+	overflow-x: auto;
+	width: 100%;
+	display: inline-block;
+}
+
+#content .train-carriages a, #content .train-carriages div {
+	display: inline-block;
+	margin: 0 1px 10px;
+	border-radius: 15%;
+	height: 18px;
+	overflow: visible;
+	width: 48px;
+	background-color: #80b5d6;
+	cursor: pointer;
+}
+
+#content .train-carriages .train-carriage-item:hover {
+	background-color: #36b2ef;
+}
+
+#content .train-carriages img {
+	width: 100%;
+}
+
+#content .train-carriages .train-head {
+	background-color: white;
+}
+
+#content .train-carriages .text-inf {
+	font-size: 9px;
+	color: #3a87ad;
+}
+
+#content .slide-train .flex {
+	justify-content: center; 
+}
+
+#content .train-seat-title {
+	font-size: 18px;
+	font-weight: 500;
+	color: #317eac;
+	text-align: center;
+}
+
+#content .train-seat {
+	flex-wrap: wrap;
+	gap: 10px;
+	border-radius: 10px;
+	border: 3px solid #385d8a;
+	margin: 0;
+	padding: 5px 10px;
+	height: 176px;
+	justify-content: space-around !important;
+	
+	
+}
+
+
+#content .Comp-title.text-center {
+	margin: 0;
+	margin-bottom: 10px;
+}
+
+#content .train-seat .comp-seat {
+	display: grid;
+	grid-template-columns: auto auto auto;
+	gap: 2px;
+	column-gap: 15px;
+}
+
+#content .train-seat .comp-seat-item {
+	/*background: blue;
+    color: white;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+    font-size: 12px;
+    border-radius: 5px;
+    position: relative;*/
+	width: 30px;
+	height: 30px;
+	border-radius: 8px;
+	text-align: center;
+	line-height: 30px;
+	color: white;
+	background: blue;
+
+}
+
+#content .train-seat .seat {
+	width: 30px;
+	height: 30px;
+	border-radius: 8px;
+	text-align: center;
+	line-height: 30px;
+}
+
+#content .train-seat .comp-seat-item:hover {
+	cursor: pointer;
+}
+
+#content .train-seat .comp-seat-item::after {
+	position: absolute;
+	content: "";
+	height: 100%;
+	top: 0;
+	right: -2px;
+	width: 2px;
+	background-color: rgb(104, 104, 104);
+}
+
+#content .train-seat  span {
+	
+}

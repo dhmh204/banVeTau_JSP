@@ -1,0 +1,48 @@
+.yellow {
+  background-color: #fff024 !important;
+}
+
+.blue {
+  background-color: #0091d4 !important;
+}
+
+.green {
+  background-color: #9bc21e !important;
+}
+
+#content .center .label {
+  background: url("./img/label_bg.png") right bottom no-repeat #0082c4;
+  width: 150px;
+  margin-bottom: 20px;
+  padding: 5px 10px;
+}
+#content .center .label b {
+  color: white;
+  text-transform: uppercase;
+  font-family: Verdana;
+  font-size: 14px;
+}
+
+#content .center {
+  width: 100%;
+}
+
+#content .center .guide-items {
+  padding: 0 15px;
+}
+
+#content .center .guide-item {
+  color: #555;
+}
+#content .center .child {
+  padding-left: 20px;
+}
+
+#content .center .guide-item a {
+  text-decoration: none;
+  color: #2fa4e7;
+}
+
+#content .center .guide-item a:hover {
+  text-decoration: underline;
+}
